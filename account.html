@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Modern Account Page</title>
+    <link rel="stylesheet" href="css/acc.css">
+</head>
+<body>
+
+<div class="container" id="container">
+
+    <!-- Sign Up -->
+    <div class="form-container sign-up">
+        <form>
+            <h2>Create Account</h2>
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email" required>
+            <input type="password" placeholder="Password" required>
+            <button>Sign Up</button>
+        </form>
+    </div>
+
+    <!-- Sign In -->
+    <div class="form-container sign-in">
+        <form>
+            <h2>Login</h2>
+            <input type="email" placeholder="Email" required>
+            <input type="password" placeholder="Password" required>
+            <button>Sign In</button>
+        </form>
+    </div>
+
+    <!-- Overlay -->
+    <div class="overlay-container">
+        <div class="overlay">
+            <div class="overlay-panel left">
+                <h1>Welcome Back!</h1>
+                <p>Already have an account?</p>
+                <button onclick="toggle()">Login</button>
+            </div>
+            <div class="overlay-panel right">
+                <h1>Hello, Friend!</h1>
+                <p>New here? Create your account</p>
+                <button onclick="toggle()">Register</button>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<script>
+function toggle() {
+    document.getElementById("container").classList.toggle("active");
+}
+</script>
+
+</body>
+</html>

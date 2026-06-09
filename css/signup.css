@@ -1,0 +1,62 @@
+  body {
+            font-family: Arial;
+            background: #eef3f8;
+        }
+        body {
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+        .container {
+            width: 450px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 6px 0;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #4aa3df;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+        }
+        .container form{
+            padding-bottom: 15px;
+    font-size: 16px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 0 20px 0px rgb(210, 233, 235);
+    border-radius: 20px;
+    padding-top: 20px;
+    padding-left: 30px;
+    padding-right: 40px;
+        }
+        .container a{
+            box-shadow: 0 0 20px 0px rgb(95, 236, 159);
+    box-sizing: border-box;
+    padding-left: 15px;
+    padding-right: 15px;
+    text-align: center;
+    padding-top: 0px;
+    padding-bottom: 2px;
+    border-radius: 15px;
+    border: 2px solid #3a2bbd;
+    background-color: #76e48e;
+        }
+        .container p{
+            padding-top: 10px;
+    padding-bottom: 30px;
+        }

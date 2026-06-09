@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Departments | Central Calcutta Polytechnic</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background-color: #f9fafb;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #003366;
+      color: white;
+      padding: 30px 0;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+
+    header h1 {
+      margin-bottom: 10px;
+      font-weight: 700;
+      font-size: 2.5rem;
+      letter-spacing: 2px;
+    }
+
+    .principal-name {
+      margin: 0;
+      font-weight: 400;
+      font-size: 1.1rem;
+      color: #cfd8dc;
+      letter-spacing: 1px;
+      margin-bottom: 15px;
+    }
+
+    nav a {
+      color: #e0e0e0;
+      margin: 0 20px;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 1rem;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #ffb700;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    h2.section-title {
+      text-align: center;
+      font-size: 2.2rem;
+      margin-bottom: 50px;
+      color: #003366;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .department-card {
+      display: flex;
+      background: white;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+      border-radius: 15px;
+      margin-bottom: 40px;
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .department-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+    }
+
+    .department-icon {
+      flex-shrink: 0;
+      width: 140px;
+      height: 140px;
+      margin-right: 30px;
+      color: #004080;
+    }
+
+    .department-content {
+      flex-grow: 1;
+    }
+
+    .department-content h3 {
+      color: #004080;
+      font-size: 1.8rem;
+      margin-bottom: 10px;
+      font-weight: 700;
+    }
+
+    .department-content p.head {
+      font-weight: 600;
+      margin-bottom: 15px;
+      font-size: 1rem;
+      color: #555;
+    }
+
+    .department-content p.description {
+      font-size: 1rem;
+      margin-bottom: 15px;
+      color: #666;
+      line-height: 1.4;
+    }
+
+    .department-content ul {
+      list-style: disc inside;
+      color: #444;
+      font-size: 0.95rem;
+      line-height: 1.5;
+      margin-left: 5px;
+    }
+
+    footer {
+      background-color: #003366;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+      margin-top: 50px;
+      font-size: 0.9rem;
+      letter-spacing: 0.05em;
+      user-select: none;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .department-card {
+        flex-direction: column;
+        text-align: center;
+      }
+      .department-icon {
+        margin: 0 0 20px 0;
+        width: 120px;
+        height: 120px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Central Calcutta Polytechnic</h1>
+    <p class="principal-name">Principal: Mr. Tapas Das</p>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Departments</a>
+      <a href="#">Admissions</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h2 class="section-title">Our Departments</h2>
+
+    <!-- CST Department -->
+    <article class="department-card">
+      <svg class="department-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 64 64" stroke="currentColor" stroke-width="2">
+        <rect x="10" y="14" width="44" height="36" rx="2" ry="2" stroke-linejoin="round" />
+        <path d="M14 22h36M14 30h36M14 38h36" stroke-linecap="round" stroke-linejoin="round" />
+        <circle cx="22" cy="46" r="2" />
+        <circle cx="42" cy="46" r="2" />
+      </svg>
+      <div class="department-content">
+        <h3>Computer Science & Technology (CST)</h3>
+        <p class="head"><strong>Head of Department:</strong> Mr. S.Roy</p>
+        <p class="description">
+          The CST department covers software development, web design, networking, databases, and emerging technologies like AI and machine learning.
+        </p>
+        <ul>
+          <li>Course: Diploma in Computer Science & Technology</li>
+          <li>Facilities: Programming Lab, Networking Lab, IoT Lab</li>
+          <li>Projects: Software development, coding competitions, practical workshops</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- Electrical Engineering -->
+    <article class="department-card">
+      <svg class="department-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 64 64" stroke="currentColor" stroke-width="2">
+        <path d="M22 54l20-44H22l-4 10 6 6-6 6 4 10z" stroke-linejoin="round" stroke-linecap="round" />
+      </svg>
+      <div class="department-content">
+        <h3>Electrical Engineering</h3>
+        <p class="head"><strong>Head of Department:</strong> Mrs.D.sen</p>
+        <p class="description">
+          This department trains students in electrical machines, circuits, power systems, and control technologies.
+        </p>
+        <ul>
+          <li>Course: Diploma in Electrical Engineering</li>
+          <li>Facilities: Electrical Machines Lab, Power Electronics Lab</li>
+          <li>Activities: Wiring practice, industrial visits</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- Mechanical Engineering -->
+    <article class="department-card">
+      <svg class="department-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 64 64" stroke="currentColor" stroke-width="2">
+        <circle cx="32" cy="32" r="10" />
+        <path d="M32 22v20M22 32h20M27 27l10 10M27 37l10-10" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+      <div class="department-content">
+        <h3>Mechanical Engineering</h3>
+        <p class="head"><strong>Head of Department:</strong> Mr. D. Das</p>
+        <p class="description">
+          Focused on thermodynamics, machine design, manufacturing, and CAD, this department prepares students for core engineering industries.
+        </p>
+        <ul>
+          <li>Course: Diploma in Mechanical Engineering</li>
+          <li>Facilities: Workshop, CAD Lab, Thermal Lab</li>
+          <li>Training: CNC machine, design projects</li>
+        </ul>
+      </div>
+    </article>
+
+    
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Central Calcutta Polytechnic. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

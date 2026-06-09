@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Create Student Account</title>
+    <link rel="stylesheet" href="css/signup.css">
+
+</head>
+
+<body>
+
+<div class="container">
+    <h2 align ="center">Create Student Account</h2>
+
+    <form action="sign_up.php" method="post">
+          Name:<input type="text" placeholder="Name" name="username"><br>
+                Registration No:<input type="text" placeholder="ID" name="reg" ><br>
+                Department:<input type="text" placeholder="CST/ME/EE/ETCE" name="dept"><br>
+                Year:<input type="text" placeholder="1st/2nd/3rd" name="year"><br>
+                Semester:<input type="text" placeholder="1st/2nd/3rd/4th/5th/6th" name="sem" ><br>
+                Email:<input type="email" placeholder="********@gmail.com" name="email" required><br>
+                Guardian Name:<input type="name" placeholder="guardian name" name="guardian_name" required><br>
+                Guardian Contact:<input type="text" placeholder="guardian contact" name="guardian_contact" required><br>
+
+                Password:<input type="password" placeholder="********" name="password" required><br>
+                
+                 
+
+        <button type="submit" name="create_account">Create Account</button>
+        <p> Have an account? <a href="login_1.html"> Log in</a></p>
+    </form>
+    <script>
+const params = new URLSearchParams(window.location.search);
+const type = params.get("type");
+
+if(type === "register"){
+    // show register form
+} else {
+    // show login form
+}
+</script>
+</div>
+
+</body>
+</html>
